@@ -1,0 +1,30 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Local configuration file (SDK paths, local configurations)
+local.properties
+
+# Log files
+*.log
+
+# Keystores & credentials
+*.jks
+*.keystore
+*.pk8
+*.pem
+
+# Captures and profiling data
+captures/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

@@ -16,7 +16,4 @@ public class UserPost {
     private User author;
     private Date time;
     private String content;
-    public String getEmail() {
-        return author != null ? author.getEmail() : "";
-    }
 }
